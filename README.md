@@ -1,2 +1,2 @@
-# C-Projects
-C++ projects developed through course work of CS120 class
+# Python Projects
+Python coding porjections designed within an online class taken
